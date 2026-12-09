@@ -1,11 +1,11 @@
 {
-    "name": "نظام الأردن لتخطيط الموارد · Jordan ERP",
-    "short_name": "Jordan ERP",
+    "name": "ميزان للأعمال · Mizan ERP",
+    "short_name": "Mizan ERP",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#F5F7F8",
-    "theme_color": "#0F766E",
-    "description": "Jordan ERP demo (simulated data)",
+    "background_color": "#F5F7FA",
+    "theme_color": "#1B498B",
+    "description": "Mizan ERP — Accounting, Sales, Inventory, and JoFotara",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
