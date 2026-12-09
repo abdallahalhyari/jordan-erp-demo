@@ -65095,7 +65095,7 @@ cKt(a,b){var s
 if(A.hJ(b)<12)s=a.gahG()
 else s=A.hJ(b)<18?a.gahE():a.gahF()
 return s},
-d5n(){return!1},
+d5n(){return!0},
 t8(a,b,c,d){return A.dkP(a,b,c,d)},
 dkP(a,b,c,d){var s=0,r=A.p(t.a),q,p=2,o=[],n,m,l,k,j,i
 var $async$t8=A.q(function(e,f){if(e===1){o.push(f)
@@ -184743,7 +184743,7 @@ b3f(a){return"\u0623\u064f\u0644\u063a\u064a \u0627\u0644\u0633\u0646\u062f "+a+
 gaja(){return"\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0648\u0627\u0644\u062f\u0639\u0645"},
 gajd(){return"\u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u062a\u0637\u0628\u064a\u0642"},
 gaji(){return"\u0645\u0635\u062f\u0631 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a"},
-gajj(){return"\u0628\u064a\u0627\u0646\u0627\u062a \u062a\u062c\u0631\u064a\u0628\u064a\u0629"},
+gajj(){return"\u0628\u064a\u0627\u0646\u0627\u062a JODB \u0627\u0644\u062d\u064a\u0629"},
 gajm(){return"\u0648\u0636\u0639 \u062c\u0648 \u0641\u0648\u062a\u0631\u0629"},
 gajB(){return"\u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629 \u0648\u0627\u0644\u062a\u0634\u062e\u064a\u0635"},
 gajA(){return"\u062a\u0648\u062b\u0651\u0642 \u0645\u0644\u0641\u0627\u062a \u0627\u0644\u062a\u0634\u062e\u064a\u0635 \u0645\u0633\u0627\u0631 \u0627\u0644\u0637\u0644\u0628 \u0648\u0631\u0645\u0632 \u0627\u0644\u0627\u0633\u062a\u062c\u0627\u0628\u0629 \u0648\u0627\u0644\u0645\u062f\u0629\u060c \u0645\u0639 \u0627\u0633\u062a\u0628\u0639\u0627\u062f \u0643\u0644\u0645\u0627\u062a \u0627\u0644\u0628\u062d\u062b \u0648\u0623\u0633\u0645\u0627\u0621 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645\u064a\u0646 \u0648\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u0648\u062a\u0641\u0627\u0635\u064a\u0644 \u0627\u0644\u0623\u062e\u0637\u0627\u0621."},
@@ -187465,7 +187465,7 @@ b3f(a){return"Receipt "+a+" cancelled."},
 gaja(){return"Release and support"},
 gajd(){return"App version"},
 gaji(){return"Data mode"},
-gajj(){return"Demo data"},
+gajj(){return"JODB Live proxy"},
 gajm(){return"JoFotara mode"},
 gajB(){return"Privacy and diagnostics"},
 gajA(){return"Diagnostic logs record request metadata such as paths, status codes, and timing. They omit search terms, usernames, credentials, and raw server errors."},
@@ -225574,7 +225574,7 @@ if(A.d5n()){q=$.ow
 p=$.aT.h(0,B.aNA)
 o=p==null?null:A.av("cG3()").a(p).$0()
 if(o==null)o=new A.aa8(A.a([],t.E5))
-q=new A.afV("",o,A.dl9(),B.e,new A.aWj(A.diN(),A.y(A.av("+(b,t)"),A.av("W<b>")),A.y(t.N,A.av("+at,etag,text(b4,b?,b)")),q))}else q=null
+q=new A.afV("https://jordan-erp-jodb-gateway.abdallahalhyari.workers.dev",o,A.dl9(),B.e,new A.aWj(A.diN(),A.y(A.av("+(b,t)"),A.av("W<b>")),A.y(t.N,A.av("+at,etag,text(b4,b?,b)")),q))}else q=null
 return q})
 s($,"du_","IC",()=>{var q,p,o=A.av("eq"),n=A.aL(o)
 for(q=0;q<32;++q){p=B.Ng[q]
