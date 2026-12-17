@@ -1,7 +1,7 @@
 {
-  "source_commit": "49a22f0e0eae2dd3f7b84dcb55c12efdcef9f437",
+  "source_commit": "aedf6cd7b0e1b5bf870bcc42564657824d80073e",
   "version": "0.1.0",
   "build_number": "1",
   "mode": "Demo",
-  "main_js_sha256": "f480b9f83b9025b762def71de8e827fb8dc4bb0c23f3654e9fa490fb0565660f"
+  "main_js_sha256": "af7587ebcd102b5272f660f67ae330e69d651ca5b0a2f84045d530856d6d545d"
 }
